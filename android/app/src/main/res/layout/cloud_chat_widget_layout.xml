@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+   <ImageView
+    android:id="@+id/btn_refresh"
+    android:layout_width="28dp"
+    android:layout_height="28dp"
+    android:padding="4dp"
+    android:src="@android:drawable/stat_notify_sync"
+    android:contentDescription="Refresh"
+    android:layout_alignParentRight="true"
+    android:layout_alignParentTop="true"
+    android:tint="#0077B6"
+    android:background="?android:attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/chat_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Awan ini teman mu!"
+        android:textColor="#0077B6"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true" />
+
+    <LinearLayout
+        android:id="@+id/main_content_area"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@id/chat_title"
+        android:layout_marginTop="25dp" 
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/cloud_avatar"
+            android:layout_width="65dp" 
+            android:layout_height="65dp"
+            android:src="@drawable/avatar_awan"
+            android:layout_marginRight="10dp"
+            android:scaleType="fitCenter"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#F0F8FF"
+                android:padding="12dp"
+                android:elevation="2dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/cloud_question_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hai! Hari ini ada kegiatan?"
+                    android:textColor="#333333"
+                    android:textSize="12sp"
+                    android:lineSpacingExtra="2dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_buttons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@id/main_content_area"
+        android:layout_marginTop="12dp"
+        android:layout_marginLeft="75dp" 
+        android:gravity="left">
+
+        <Button
+            android:id="@+id/btn_reply_positive"
+            android:layout_width="wrap_content"
+            android:layout_height="35dp" 
+            android:text="IYA"
+            android:textSize="10sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2383ff"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:layout_marginRight="8dp" />
+
+        <Button
+            android:id="@+id/btn_reply_negative"
+            android:layout_width="wrap_content"
+            android:layout_height="35dp"
+            android:text="TIDAK"
+            android:textSize="10sp"
+            android:textColor="#555555"
+            android:backgroundTint="#E0E0E0"
+            android:insetTop="0dp"
+            android:insetBottom="0dp" />
+    </LinearLayout>
+
+</RelativeLayout>
